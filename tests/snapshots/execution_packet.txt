@@ -1,0 +1,5 @@
+{"name": "Agent.run", "calls": [], "inputs": [], "outputs": [], "state_changes": [], "conditions": [], "raises": [], "catches": [], "evidence": {"path": "agent.py", "line": 2}}
+
+源码 agent.py:2
+    def run(self):
+        return self.step()

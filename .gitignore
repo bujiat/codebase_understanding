@@ -1,0 +1,37 @@
+# 敏感文件
+.env
+.env.*
+!.env.example
+src/codeintel/.env
+*.pem
+*.key
+*.p12
+credentials.json
+secrets.json
+
+# 运行记录
+logs/
+.runs/
+
+# 测试运行留下的缓存和覆盖率报告
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# 生成的分析报告（analyze-project / analyze-evolution 的输出）
+out/
+/mini-report.*
+/mini-evolution.*
+/src/mini-project.*
+/src/mini-project-context.json
+/src/mini-eval.*
+/src/mini-understanding.*
+/src/mini-report.*
+
+# 其他
+/docs
+

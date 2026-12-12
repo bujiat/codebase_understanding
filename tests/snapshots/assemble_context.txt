@@ -1,0 +1,10 @@
+[
+  {
+    "role": "system",
+    "content": "系统提示"
+  },
+  {
+    "role": "user",
+    "content": "<retrieved>\n文件 a.py:1\n</retrieved>\n以上是检索到的位置，不能直接当作证据。需要用工具读取源码。\n\n<task>\n当前任务\n</task>"
+  }
+]

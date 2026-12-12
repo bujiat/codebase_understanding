@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codeintel"
+version = "0.1.0"
+description = "Read a repository and write a checkable understanding report."
+requires-python = ">=3.11"
+
+[project.scripts]
+codeintel = "codeintel.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+markers = [
+    "integration: 需要本机已有的真实仓库，缺失时跳过",
+]

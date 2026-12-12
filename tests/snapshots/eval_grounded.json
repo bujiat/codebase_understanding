@@ -1,0 +1,16 @@
+{
+  "case": "grounded_citation",
+  "checks": [
+    {
+      "name": "prompt_version",
+      "status": "pass",
+      "version": "f4c4e8ad480cef801d886dd6dcfe20cafc22c737d6728479a305ff7a264688ae"
+    },
+    {"name": "model_recorded", "status": "pass"},
+    {"name": "usage_source", "status": "pass"},
+    {"name": "context_has_task", "status": "pass"},
+    {"name": "evidence_coverage", "status": "pass"},
+    {"name": "evidence_in_context", "status": "pass"},
+    {"name": "factual_truth", "status": "unavailable"}
+  ]
+}
