@@ -39,7 +39,8 @@ def _citations(text: str) -> list[str]:
     found = []
     seen: set[str] = set()
     for match in _CITATION.finditer(text):
-        point = f"{match.group(1).replace('\\', '/')}:{match.group(2)}"
+        path = match.group(1).replace("\\", "/")
+        point = f"{path}:{match.group(2)}"
         if point not in seen:
             seen.add(point)
             found.append(point)
